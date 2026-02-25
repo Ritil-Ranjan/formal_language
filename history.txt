@@ -1,0 +1,3 @@
+load
+fold ∃! empty_set tep1
+1

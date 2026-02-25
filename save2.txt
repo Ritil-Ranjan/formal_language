@@ -1,0 +1,38 @@
+2
+0
+2
+2
+≠
+2
+∉
+0
+2
+A
+A
+v0
+B
+B
+v1
+0
+3
+empty_set
+∃!A ∀B B∉A
+∃! A ∀ B S1 B A 
+not_belongs_to
+¬A∈B
+¬ R1 A B 
+not_equal_to
+¬A=B
+¬ R0 A B 
+0
+0
+2
+∉
+¬d0∈d1
+¬ R1 d0 d1 
+1
+≠
+¬d0=d1
+¬ R0 d0 d1 
+0
+0

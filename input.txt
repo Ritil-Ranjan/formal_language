@@ -1,0 +1,90 @@
+
+2027, M.Tech Dual Degree 5Y, IIT Kharagpur, 8.77/10
+2022, Class XII CBSE, Leeds Asian School, Patna, 90.0%
+202, Class X CBSE,  Delhi Public School, Patna, 96.2%
+
+Research Intern | IIT Patna | Prof Jimson Mathew  Dec 24-Present}
+
+ ⁠Aim to design a new loss function to evaluate the classification of supermarket products
+ ⁠Analysed the preexisting models like YOLO, Retinanet and loss functions like Dice loss, Focal Loss, NIoU loss etc implemented for this task
+ ⁠Performed a thorough study of the image dataset to understand significant patterns
+
+
+
+{Youtube Comment Analysis using BERT and Semantic Clustering   May 2025}
+
+ Developed an {end-to-end NLP pipeline} that {automatically processes, classifies, and clusters thousands of YouTube comments} for popular content creators
+ Fetched {$$50K comments} from a single video and applied several text preprocessing techniques on it.
+ {Filtered non-English and Romanized Hindi sentences} from it thus reducing it to $$12K comments.
+ {Fine-tuned BERT} and DISTILBERT models to classify sentences into assertive, imperative and interrogative achieving {89.4\% and 88.5\% accuracy} respectively and \textbf{89.1\% and 88.2\% F1-score}.
+ Performed {Sentiment Analysis} on comments containing assertive sentences.
+ Designed {semantic clustering} using {Sentence Transformers + DBSCAN} to group similar comments, {reducing creator’s review time by over 80\%}.
+
+{Graph Classification using PCA and Logistic Regression | Department of Mathematics | IIT Kharagpur   April 2025}
+
+ Collected and processed {social graph data (76K nodes, 126K edges)} from the SNAP Twitter dataset for clique classification.
+ Extracted 4-hop ego subgraphs and engineered 500-dimensional degree-based features for each.
+ Implemented efficient clique detection using the {PMC algorithm}, reducing detection time from 36 hours to 10 minutes.
+ Applied {SMOTE} to address class imbalance, and reduced feature dimensionality using PCA (10/30/50 components).
+ Achieved up to {72.75\% accuracy} using logistic regression trained via {Newton’s method}, with results improving after 50 principal components.
+
+{Least Squares on MNIST dataset | Department of AI | IIT Kharagpur  September 2024}
+
+ Loaded, splitted, normalized MNIST dataset and performed one-hot encoding of labels.
+ Implemented {least squares classifier} using only {np.linalg.lstsq}.
+ Achieved {86\% and 85\% accuracy} on {training and testing data} respectively.
+
+{AWARDS AND ACHIEVEMENTS}
+{
+
+     Ranked in the top {0.8 percentile} with an {All India Rank of 1294} in Joint Entrance Examination{ (JEE) Advanced 2022}
+
+     Secured {358/390 marks} in the prestigious Birla Institute of Technology and Science Admission Test{ (BITSAT) 2022}.
+
+     Secured {61.25/100 marks} in the Kishore Vaigyanik Protsahan Yojana Exam {(KVPY)} Fellowship in {2020} in the SA Stream{(AIR - 297)}.
+    
+     Secured an overall percentile of {99.70} and an {All India Rank of 2738} in Joint Entrance Examination {(JEE) Mains 2022}.
+
+     Qualified Pre-Regional Mathematics Olympiad{ (PRMO)} in the year 2019 and was selected to give the Regional Mathematics Olympiad{ (RMO)}.
+
+     Qualified {Indian Olympiad Qualifier in Mathematics} in the year 2020 and was selected to give the {Indian National Mathematics Olympiad}.
+
+     Qualified Indian Institute of Science Education and Research{(IISER) Aptitude Test (IAT)}  in {2022} with an {All India Rank of 7}.
+    
+     Secured {155.083 marks} in West Bengal Joint Entrance Examination {(WBJEE)} 2022 with a {General Merit Rank} of {28}.
+
+     Secured {152/200 marks} in {National Talent Search Exam (NTSE) Stage-1} and got {state rank of 10 in Bihar}, thus qualifying for Stage-2.
+}
+
+{RELEVANT COURSEWORK}
+{
+{Computer Science:} Linear Algebra for AI and ML | Design and Analysis of Algorithms | File Organisation and Database Systems0.3em]
+{Mathematics:} Big Data Analysis | Probability and Statistics | Stochastic Processes | Applied Computational methods | Numerical Methods Lab | Topology | Numerical Solutions to Ordinary and Partial Differential Equations | Functional Analysis | Combinatorics and Graph Theory
+{Other:} Quantum Physics | General Theory of Relativity | Basic Electronics | Basic Engineering Mechanics
+}
+
+{SKILLS AND EXPERTISE}
+{
+{Languages:} C++, Python, Matlab, C
+{Libraries:} NumPy, Pandas, Matplotlib, Seaborn, sklearn, transformers, langdetect, nltk, spacy
+{Other softwares:} Github, Google Workspace, Microsoft Visual Studio Code, Canva, Microsoft Suite
+}
+
+{POSITIONS OF RESPONSIBILITY}
+{
+{Ex - School Review Committee Head | Gopali Youth Welfare Society   Jun 2024 - April 2025}
+
+ Supervised overall functioning of our flagship initiative JVM which is a school-cum-hostel providing {free-of-cost education to 200+ students}.
+ Took responsibility of {team management} of this team consisting of 14 Senior Executive Members and 24 Junior Executive Members.
+ Senior Incharge for various important events such as Independence day, {Aashayein} which saw footfall of more than 500 people.
+}
+
+{EXTRA CURRICULAR ACTIVITIES}
+{
+
+ Guided first year students in their academic journey as a {Student Mentor} under the {Students Welfare Group}.
+
+}
+
+{document}
+

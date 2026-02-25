@@ -1,0 +1,50 @@
+6
+0
+2
+2
+≠
+2
+∉
+0
+6
+A
+A
+v1
+B
+B
+v2
+C
+C
+v4
+a
+a
+v3
+b
+b
+v5
+x
+x
+v0
+0
+3
+empty_set
+∃!A ∀B B∉A
+∃! A ∀ B S1 B A 
+not_belongs
+¬A∈B
+¬ R1 A B 
+not_equal
+¬A=B
+¬ R0 A B 
+0
+0
+2
+∉
+¬d0∈d1
+¬ R1 d0 d1 
+1
+≠
+¬d0=d1
+¬ R0 d0 d1 
+0
+0

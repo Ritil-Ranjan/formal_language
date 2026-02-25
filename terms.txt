@@ -1,0 +1,6 @@
+A: A: v₁ 
+B: B: v₂ 
+C: C: v₄ 
+a: a: v₃ 
+b: b: v₅ 
+x: x: v₀ 

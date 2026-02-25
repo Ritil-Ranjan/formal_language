@@ -1,0 +1,14 @@
+node QR2 blue
+node QR1 blue
+node Q2 blue
+node PC blue
+node rfl red
+node Q1 blue
+node temp1 red
+node E3 blue
+node E2 blue
+node temp2 red
+node E1 blue
+edge E1 rfl
+edge E3 temp1
+edge E3 temp2

@@ -1,0 +1,2 @@
+P2: R0 x succ : R₀ v₀ f₀ v₁ 
+P2: R0 x succ : R₀ v₀ f₀ v₁ 

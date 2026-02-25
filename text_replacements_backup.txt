@@ -1,0 +1,277 @@
+(
+        {
+        on = 1;
+        replace = asymptotic;
+        with = "\\U2243";
+    },
+        {
+        on = 1;
+        replace = congruent;
+        with = "\\U2245";
+    },
+        {
+        on = 1;
+        replace = approx;
+        with = "\\U2248";
+    },
+        {
+        on = 1;
+        replace = tilde;
+        with = "\\U223c";
+    },
+        {
+        on = 1;
+        replace = "Q.E.D.";
+        with = "\\U25a1";
+    },
+        {
+        on = 1;
+        replace = empty;
+        with = "\\U2205";
+    },
+        {
+        on = 1;
+        replace = intersection;
+        with = "\\U2229";
+    },
+        {
+        on = 1;
+        replace = union;
+        with = "\\U222a";
+    },
+        {
+        on = 1;
+        replace = subset;
+        with = "\\U2286";
+    },
+        {
+        on = 1;
+        replace = Subset;
+        with = "\\U2282";
+    },
+        {
+        on = 1;
+        replace = lambda;
+        with = "\\U03bb";
+    },
+        {
+        on = 1;
+        replace = Lambda;
+        with = "\\U039b";
+    },
+        {
+        on = 1;
+        replace = "\\U00ac_\\U2208";
+        with = "\\U2209";
+    },
+        {
+        on = 1;
+        replace = belong;
+        with = "\\U2208";
+    },
+        {
+        on = 1;
+        replace = "for_all";
+        with = "\\U2200";
+    },
+        {
+        on = 1;
+        replace = iff;
+        with = "\\U21d4";
+    },
+        {
+        on = 1;
+        replace = imply;
+        with = "\\U21d2";
+    },
+        {
+        on = 1;
+        replace = not;
+        with = "\\U00ac";
+    },
+        {
+        on = 1;
+        replace = or;
+        with = "\\U2228";
+    },
+        {
+        on = 1;
+        replace = and;
+        with = "\\U2227";
+    },
+        {
+        on = 1;
+        replace = sqrt;
+        with = "\\U221a";
+    },
+        {
+        on = 1;
+        replace = proportional;
+        with = "\\U221d";
+    },
+        {
+        on = 1;
+        replace = differntial;
+        with = "\\U2202";
+    },
+        {
+        on = 1;
+        replace = Nabla;
+        with = "\\U2207";
+    },
+        {
+        on = 1;
+        replace = omega;
+        with = "\\U03c9";
+    },
+        {
+        on = 1;
+        replace = Omega;
+        with = "\\U03a9";
+    },
+        {
+        on = 1;
+        replace = psi;
+        with = "\\U03c8";
+    },
+        {
+        on = 1;
+        replace = Psi;
+        with = "\\U03a8";
+    },
+        {
+        on = 1;
+        replace = phi;
+        with = "\\U03c6";
+    },
+        {
+        on = 1;
+        replace = Phi;
+        with = "\\U03a6";
+    },
+        {
+        on = 1;
+        replace = tau;
+        with = "\\U03c4";
+    },
+        {
+        on = 1;
+        replace = sigma;
+        with = "\\U03c3";
+    },
+        {
+        on = 1;
+        replace = Sigma;
+        with = "\\U03a3";
+    },
+        {
+        on = 1;
+        replace = rho;
+        with = "\\U03c1";
+    },
+        {
+        on = 1;
+        replace = pi;
+        with = "\\U03c0";
+    },
+        {
+        on = 1;
+        replace = Pi;
+        with = "\\U03a0";
+    },
+        {
+        on = 1;
+        replace = "small_o";
+        with = "\\U03bf";
+    },
+        {
+        on = 1;
+        replace = "Big_O";
+        with = "\\U039f";
+    },
+        {
+        on = 1;
+        replace = xi;
+        with = "\\U03be";
+    },
+        {
+        on = 1;
+        replace = nu;
+        with = "\\U03bd";
+    },
+        {
+        on = 1;
+        replace = mu;
+        with = "\\U03bc";
+    },
+        {
+        on = 1;
+        replace = kappa;
+        with = "\\U03ba";
+    },
+        {
+        on = 1;
+        replace = iota;
+        with = "\\U03b9";
+    },
+        {
+        on = 1;
+        replace = theta;
+        with = "\\U03b8";
+    },
+        {
+        on = 1;
+        replace = Theta;
+        with = "\\U0398";
+    },
+        {
+        on = 1;
+        replace = eta;
+        with = "\\U03b7";
+    },
+        {
+        on = 1;
+        replace = zeta;
+        with = "\\U03b6";
+    },
+        {
+        on = 1;
+        replace = epsilon;
+        with = "\\U03b5";
+    },
+        {
+        on = 1;
+        replace = delta;
+        with = "\\U03b4";
+    },
+        {
+        on = 1;
+        replace = Delta;
+        with = "\\U0394";
+    },
+        {
+        on = 1;
+        replace = Gamma;
+        with = "\\U0393";
+    },
+        {
+        on = 1;
+        replace = gamma;
+        with = "\\U03b3";
+    },
+        {
+        on = 1;
+        replace = beta;
+        with = "\\U03b2";
+    },
+        {
+        on = 1;
+        replace = alpha;
+        with = "\\U03b1";
+    },
+        {
+        on = 1;
+        replace = exist;
+        with = "\\U2203";
+    }
+)

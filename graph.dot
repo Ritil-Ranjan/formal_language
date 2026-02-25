@@ -1,0 +1,21 @@
+digraph G {
+rankdir=TB;
+node [fontname="Helvetica"];
+rfl [shape=ellipse, color=red, penwidth=2];
+sym [shape=ellipse, color=red, penwidth=2];
+trans [shape=ellipse, color=red, penwidth=2];
+inv_0 [shape=point, width=0.01, label=""];
+inv_0 -> rfl;
+inv_1 [shape=point, width=0.01, label=""];
+inv_1 -> temp1;
+inv_2 [shape=point, width=0.01, label=""];
+inv_2 -> temp2;
+inv_3 [shape=point, width=0.01, label=""];
+inv_3 -> temp1;
+inv_4 [shape=point, width=0.01, label=""];
+inv_4 -> temp2;
+inv_5 [shape=point, width=0.01, label=""];
+inv_5 -> sym;
+inv_6 [shape=point, width=0.01, label=""];
+inv_6 -> trans;
+}
